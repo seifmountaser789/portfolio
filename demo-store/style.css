@@ -345,3 +345,17 @@ body.cart-open .drawer-mask { opacity: 1; pointer-events: auto; }
   .card:hover, .btn:hover, .cat:hover, .thumb:hover { transform: none !important; }
   .card:hover .plate img, .banner:hover img { transform: none !important; }
 }
+
+
+/* mobile: icon-only add button in the card body, art stays uncovered */
+.addm { display: none; }
+@media (hover: none), (max-width: 720px) {
+  .card .quick { display: none; }
+  .card .price-row { align-items: center; gap: 6px; }
+  .card .was { display: none; }
+  .card .addm { display: grid; place-items: center; flex: 0 0 auto; margin-inline-start: auto;
+    width: 44px; height: 44px; border-radius: 50%; border: 0; padding: 0;
+    background: var(--accent); color: #fff; box-shadow: 0 8px 18px -10px rgba(194,65,12,.9);
+    transition: transform .18s var(--ease), background .2s var(--ease); }
+  .card .addm:active { transform: scale(.94); background: var(--accent-dark); }
+}
