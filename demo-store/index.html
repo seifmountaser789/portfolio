@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رفوف — متجر إلكتروني (نموذج تجريبي)</title>
+<meta name="description" content="نموذج تجريبي لمتجر إلكتروني عربي: ٥٠ منتجًا، ١١ قسمًا، أسعار بالجنيه المصري.">
+<meta name="robots" content="noindex">
+<script>document.documentElement.className += " js";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="sr" href="#main">تجاوز إلى المحتوى</a>
+<div class="topbar">
+  <div class="wrap">
+    <div class="t-left">
+      <span class="dot"></span><span>شحن مجاني للطلبات فوق ٧٥٠ ج.م</span>
+      <span class="hide-s">توصيل خلال ٢–٤ أيام داخل مصر</span>
+    </div>
+    <div style="display:flex;gap:16px;align-items:center">
+      <span class="hide-s" style="opacity:.75">نموذج تجريبي — للعرض فقط</span>
+      <a href="tel:+201000000000" style="display:flex;align-items:center;gap:6px"><svg class="" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg> ١٩٩٩٩</a>
+    </div>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="رفوف — الصفحة الرئيسية">
+      <span class="mark"><span>ر</span></span>
+      <span><span class="name">رفوف</span><span class="tag">كل حاجة تحتاجها وأكتر</span></span>
+    </a>
+    <form class="search" role="search" action="category.html" method="get">
+      <label class="sr" for="q">ابحث عن منتج</label>
+      <input id="q" name="q" type="search" placeholder="ابحث عن منتج، ماركة أو قسم…" autocomplete="off">
+      <label class="sr" for="sc">القسم</label>
+      <select id="sc" name="cat"><option value="">كل الأقسام</option><option value="fashion">أزياء</option><option value="electronics">إلكترونيات</option><option value="beauty">جمال وعطور</option><option value="home">منزل ومطبخ</option><option value="sport">رياضة</option><option value="kids">أطفال</option><option value="car">اكسسوارات سيارة</option><option value="books">كتب</option><option value="natural">طب طبيعي</option><option value="offers">عروض</option><option value="bags">شنط وأحذية</option></select>
+      <button type="submit" aria-label="بحث"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></svg></button>
+    </form>
+    <div class="actions">
+      <a class="act" href="#account"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></svg><span class="lbl">حسابي</span></a>
+      <a class="act" href="#wishlist"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg><span class="lbl">المفضلة</span></a>
+      <button class="act cart" type="button" data-open-cart aria-label="سلة التسوق">
+        <svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg><span class="lbl">السلة</span><span class="badge-count" data-cart-count>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="الأقسام">
+  <div class="wrap">
+    <a href="category.html" aria-current="page">كل المنتجات</a>
+    <a href="category.html?cat=fashion">أزياء</a>
+    <a href="category.html?cat=electronics">إلكترونيات</a>
+    <a href="category.html?cat=beauty">جمال وعطور</a>
+    <a href="category.html?cat=home">منزل ومطبخ</a>
+    <a href="category.html?cat=sport">رياضة</a>
+    <a href="category.html?cat=kids">أطفال</a>
+    <a href="category.html?cat=car">اكسسوارات سيارة</a>
+    <a href="category.html?cat=books">كتب</a>
+    <a href="category.html?cat=natural">طب طبيعي</a>
+    <a href="category.html?cat=offers">عروض</a>
+    <a href="category.html?cat=bags">شنط وأحذية</a>
+  </div>
+</nav>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-in">
+      <div>
+        <span class="kicker"><svg class="" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" /></svg> تخفيضات نهاية الموسم</span>
+        <h1>كل حاجة تحتاجها<br>في <em>مكان واحد</em></h1>
+        <p>أكتر من ٥٠ منتجًا مختارًا في ١١ قسمًا — من الإلكترونيات والمطبخ لحد الأزياء والكتب. أسعار بالجنيه المصري وشحن لكل المحافظات.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="category.html">تسوّق كل المنتجات <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" /></svg></a>
+          <a class="btn btn-ghost" href="#cats">تصفح الأقسام</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="img/hero.webp" alt="تسوق أونلاين" fetchpriority="high">
+        <div class="float-card"><span class="big">٥٠٪</span><small>خصم على<br>مختارات الموسم</small></div>
+      </div>
+    </div>
+    <div class="trust"><div><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+  <path d="M15 18H9" />
+  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+  <circle cx="17" cy="18" r="2" />
+  <circle cx="7" cy="18" r="2" /></svg><div><b>شحن لكل المحافظات</b><small>توصيل ٢–٤ أيام عمل</small></div></div><div><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" /></svg><div><b>استرجاع ١٤ يوم</b><small>بدون أسئلة</small></div></div><div><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></svg><div><b>دفع آمن</b><small>فوري وفاليو والبطاقات</small></div></div><div><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z" />
+  <path d="M21 16v2a4 4 0 0 1-4 4h-5" /></svg><div><b>دعم يومي</b><small>من ١٠ ص إلى ١٠ م</small></div></div></div>
+  </div>
+</section>
+
+<section class="sec" id="cats">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>تسوّق حسب القسم</h2><p>١١ قسمًا تغطي احتياجات البيت واليوم</p></div>
+      <a class="link-more" href="category.html">كل الأقسام <svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a>
+    </div>
+    <div class="cats">
+    <a class="cat reveal d0" href="category.html?cat=fashion">
+      <span class="ic" style="background:#F3E7DA;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" /></svg></span>
+      <b>أزياء</b><small>1 منتج</small>
+    </a>
+    <a class="cat reveal d1" href="category.html?cat=electronics">
+      <span class="ic" style="background:#E4ECF6;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" />
+  <path d="M12 18h.01" /></svg></span>
+      <b>إلكترونيات</b><small>2 منتج</small>
+    </a>
+    <a class="cat reveal d2" href="category.html?cat=beauty">
+      <span class="ic" style="background:#F7E4EA;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" /></svg></span>
+      <b>جمال وعطور</b><small>2 منتج</small>
+    </a>
+    <a class="cat reveal d3" href="category.html?cat=home">
+      <span class="ic" style="background:#EFE7DB;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20" />
+  <path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" />
+  <path d="m4 8 16-4" />
+  <path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8" /></svg></span>
+      <b>منزل ومطبخ</b><small>3 منتج</small>
+    </a>
+    <a class="cat reveal d0" href="category.html?cat=sport">
+      <span class="ic" style="background:#E2F0EA;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z" />
+  <path d="m2.5 21.5 1.4-1.4" />
+  <path d="m20.1 3.9 1.4-1.4" />
+  <path d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z" />
+  <path d="m9.6 14.4 4.8-4.8" /></svg></span>
+      <b>رياضة</b><small>1 منتج</small>
+    </a>
+    <a class="cat reveal d1" href="category.html?cat=kids">
+      <span class="ic" style="background:#FBF0DA;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" />
+  <path d="M15 12h.01" />
+  <path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" />
+  <path d="M9 12h.01" /></svg></span>
+      <b>أطفال</b><small>1 منتج</small>
+    </a>
+    <a class="cat reveal d2" href="category.html?cat=car">
+      <span class="ic" style="background:#E6E9EE;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+  <circle cx="7" cy="17" r="2" />
+  <path d="M9 17h6" />
+  <circle cx="17" cy="17" r="2" /></svg></span>
+      <b>اكسسوارات سيارة</b><small>1 منتج</small>
+    </a>
+    <a class="cat reveal d3" href="category.html?cat=books">
+      <span class="ic" style="background:#EFE9F5;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span>
+      <b>كتب</b><small>1 منتج</small>
+    </a>
+    <a class="cat reveal d0" href="category.html?cat=natural">
+      <span class="ic" style="background:#E5F0DF;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" />
+  <path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></svg></span>
+      <b>طب طبيعي</b><small>2 منتج</small>
+    </a>
+    <a class="cat reveal d1" href="category.html?cat=offers">
+      <span class="ic" style="background:#FBE3DB;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+  <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
+      <b>عروض</b><small>1 منتج</small>
+    </a>
+    <a class="cat reveal d2" href="category.html?cat=bags">
+      <span class="ic" style="background:#F1E8E0;color:#7A5C33"><svg class="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0" />
+  <path d="M3.103 6.034h17.794" />
+  <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" /></svg></span>
+      <b>شنط وأحذية</b><small>2 منتج</small>
+    </a></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>الأكثر مبيعًا</h2><p>مختارات العملاء هذا الشهر</p></div>
+      <a class="link-more" href="category.html">شاهد الكل <svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a>
+    </div>
+    <div class="filters" role="group" aria-label="تصفية سريعة">
+      <button class="chip" aria-pressed="true" data-filter="all">الكل</button>
+      <button class="chip" aria-pressed="false" data-filter="offers">عروض</button>
+      <button class="chip" aria-pressed="false" data-filter="electronics">إلكترونيات</button>
+      <button class="chip" aria-pressed="false" data-filter="home">منزل ومطبخ</button>
+      <button class="chip" aria-pressed="false" data-filter="beauty">جمال وعطور</button>
+    </div>
+    <div class="grid" style="margin-top:18px" data-grid>
+<article class="card reveal d0" data-cat="electronics" data-name="سماعات بلوتوث لاسلكية مع عزل للضوضاء" data-price="1290">
+  <div class="plate" style="background:#E4ECF6">
+    <a href="product.html" aria-label="سماعات بلوتوث لاسلكية مع عزل للضوضاء">
+      <img src="img/p-headphones.svg" alt="سماعات بلوتوث لاسلكية مع عزل للضوضاء" loading="lazy" width="400" height="400">
+    </a>
+    <span class="badge sale">خصم ٢٢٪</span>
+    <button class="wish" aria-label="أضف إلى المفضلة" data-wish><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></button>
+    <div class="quick"><button class="btn btn-primary" style="width:100%;padding:10px 14px;font-size:13px" data-add="headphones"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg> أضف للسلة</button></div>
+  </div>
+  <div class="body">
+    <span class="cat-label">إلكترونيات</span>
+    <h3><a href="product.html">سماعات بلوتوث لاسلكية مع عزل للضوضاء</a></h3>
+    <div class="stars"><svg class="" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span>4.8</span><span style="color:#A9B2BC">(‎214)</span></div>
+    <div class="price-row"><span class="price">1٬290<span class="cur">ج.م</span></span><span class="was">1٬650 ج.م</span></div>
+  </div>
+</article>
+<article class="card reveal d1" data-cat="home" data-name="ماكينة قهوة إسبريسو ١٥ بار" data-price="4300">
+  <div class="plate" style="background:#EFE7DB">
+    <a href="product.html" aria-label="ماكينة قهوة إسبريسو ١٥ بار">
+      <img src="img/p-coffee.svg" alt="ماكينة قهوة إسبريسو ١٥ بار" loading="lazy" width="400" height="400">
+    </a>
+    <span class="badge hit">الأكثر مبيعًا</span>
+    <button class="wish" aria-label="أضف إلى المفضلة" data-wish><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></button>
+    <div class="quick"><button class="btn btn-primary" style="width:100%;padding:10px 14px;font-size:13px" data-add="coffee"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg> أضف للسلة</button></div>
+  </div>
+  <div class="body">
+    <span class="cat-label">منزل ومطبخ</span>
+    <h3><a href="product.html">ماكينة قهوة إسبريسو ١٥ بار</a></h3>
+    <div class="stars"><svg class="" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span>4.8</span><span style="color:#A9B2BC">(‎76)</span></div>
+    <div class="price-row"><span class="price">4٬300<span class="cur">ج.م</span></span></div>
+  </div>
+</article>
+<article class="card reveal d2" data-cat="offers" data-name="حزمة العناية بالبشرة — ٣ قطع" data-price="999">
+  <div class="plate" style="background:#FBE3DB">
+    <a href="product.html" aria-label="حزمة العناية بالبشرة — ٣ قطع">
+      <img src="img/p-set.svg" alt="حزمة العناية بالبشرة — ٣ قطع" loading="lazy" width="400" height="400">
+    </a>
+    <span class="badge sale">خصم ٣١٪</span>
+    <button class="wish" aria-label="أضف إلى المفضلة" data-wish><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></button>
+    <div class="quick"><button class="btn btn-primary" style="width:100%;padding:10px 14px;font-size:13px" data-add="set"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg> أضف للسلة</button></div>
+  </div>
+  <div class="body">
+    <span class="cat-label">عروض</span>
+    <h3><a href="product.html">حزمة العناية بالبشرة — ٣ قطع</a></h3>
+    <div class="stars"><svg class="" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span>4.8</span><span style="color:#A9B2BC">(‎142)</span></div>
+    <div class="price-row"><span class="price">999<span class="cur">ج.م</span></span><span class="was">1٬450 ج.م</span></div>
+  </div>
+</article>
+<article class="card reveal d3" data-cat="electronics" data-name="ساعة ذكية رياضية بشاشة AMOLED" data-price="2450">
+  <div class="plate" style="background:#E4ECF6">
+    <a href="product.html" aria-label="ساعة ذكية رياضية بشاشة AMOLED">
+      <img src="img/p-watch.svg" alt="ساعة ذكية رياضية بشاشة AMOLED" loading="lazy" width="400" height="400">
+    </a>
+    <span class="badge new">جديد</span>
+    <button class="wish" aria-label="أضف إلى المفضلة" data-wish><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></button>
+    <div class="quick"><button class="btn btn-primary" style="width:100%;padding:10px 14px;font-size:13px" data-add="watch"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg> أضف للسلة</button></div>
+  </div>
+  <div class="body">
+    <span class="cat-label">إلكترونيات</span>
+    <h3><a href="product.html">ساعة ذكية رياضية بشاشة AMOLED</a></h3>
+    <div class="stars"><svg class="" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span>4.6</span><span style="color:#A9B2BC">(‎98)</span></div>
+    <div class="price-row"><span class="price">2٬450<span class="cur">ج.م</span></span></div>
+  </div>
+</article>
+<article class="card reveal d0" data-cat="beauty" data-name="عطر شرقي فاخر ٥٠ مل" data-price="890">
+  <div class="plate" style="background:#F7E4EA">
+    <a href="product.html" aria-label="عطر شرقي فاخر ٥٠ مل">
+      <img src="img/p-perfume.svg" alt="عطر شرقي فاخر ٥٠ مل" loading="lazy" width="400" height="400">
+    </a>
+    <span class="badge sale">خصم ١٩٪</span>
+    <button class="wish" aria-label="أضف إلى المفضلة" data-wish><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></button>
+    <div class="quick"><button class="btn btn-primary" style="width:100%;padding:10px 14px;font-size:13px" data-add="perfume"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg> أضف للسلة</button></div>
+  </div>
+  <div class="body">
+    <span class="cat-label">جمال وعطور</span>
+    <h3><a href="product.html">عطر شرقي فاخر ٥٠ مل</a></h3>
+    <div class="stars"><svg class="" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span>4.9</span><span style="color:#A9B2BC">(‎305)</span></div>
+    <div class="price-row"><span class="price">890<span class="cur">ج.م</span></span><span class="was">1٬100 ج.م</span></div>
+  </div>
+</article>
+<article class="card reveal d1" data-cat="bags" data-name="شنطة كتف جلد طبيعي" data-price="1850">
+  <div class="plate" style="background:#F1E8E0">
+    <a href="product.html" aria-label="شنطة كتف جلد طبيعي">
+      <img src="img/p-bag.svg" alt="شنطة كتف جلد طبيعي" loading="lazy" width="400" height="400">
+    </a>
+    <span class="badge sale">خصم ١٦٪</span>
+    <button class="wish" aria-label="أضف إلى المفضلة" data-wish><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></button>
+    <div class="quick"><button class="btn btn-primary" style="width:100%;padding:10px 14px;font-size:13px" data-add="bag"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg> أضف للسلة</button></div>
+  </div>
+  <div class="body">
+    <span class="cat-label">شنط وأحذية</span>
+    <h3><a href="product.html">شنطة كتف جلد طبيعي</a></h3>
+    <div class="stars"><svg class="" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span>4.7</span><span style="color:#A9B2BC">(‎61)</span></div>
+    <div class="price-row"><span class="price">1٬850<span class="cur">ج.م</span></span><span class="was">2٬200 ج.م</span></div>
+  </div>
+</article>
+<article class="card reveal d2" data-cat="bags" data-name="حذاء رياضي خفيف للجري" data-price="1150">
+  <div class="plate" style="background:#F1E8E0">
+    <a href="product.html" aria-label="حذاء رياضي خفيف للجري">
+      <img src="img/p-shoe.svg" alt="حذاء رياضي خفيف للجري" loading="lazy" width="400" height="400">
+    </a>
+    
+    <button class="wish" aria-label="أضف إلى المفضلة" data-wish><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></button>
+    <div class="quick"><button class="btn btn-primary" style="width:100%;padding:10px 14px;font-size:13px" data-add="shoe"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg> أضف للسلة</button></div>
+  </div>
+  <div class="body">
+    <span class="cat-label">شنط وأحذية</span>
+    <h3><a href="product.html">حذاء رياضي خفيف للجري</a></h3>
+    <div class="stars"><svg class="" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span>4.4</span><span style="color:#A9B2BC">(‎132)</span></div>
+    <div class="price-row"><span class="price">1٬150<span class="cur">ج.م</span></span></div>
+  </div>
+</article>
+<article class="card reveal d3" data-cat="beauty" data-name="كريم مرطب بزيت الأرغان ١٠٠ مل" data-price="320">
+  <div class="plate" style="background:#F7E4EA">
+    <a href="product.html" aria-label="كريم مرطب بزيت الأرغان ١٠٠ مل">
+      <img src="img/p-cream.svg" alt="كريم مرطب بزيت الأرغان ١٠٠ مل" loading="lazy" width="400" height="400">
+    </a>
+    
+    <button class="wish" aria-label="أضف إلى المفضلة" data-wish><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></button>
+    <div class="quick"><button class="btn btn-primary" style="width:100%;padding:10px 14px;font-size:13px" data-add="cream"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" /></svg> أضف للسلة</button></div>
+  </div>
+  <div class="body">
+    <span class="cat-label">جمال وعطور</span>
+    <h3><a href="product.html">كريم مرطب بزيت الأرغان ١٠٠ مل</a></h3>
+    <div class="stars"><svg class="" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span>4.5</span><span style="color:#A9B2BC">(‎188)</span></div>
+    <div class="price-row"><span class="price">320<span class="cur">ج.م</span></span></div>
+  </div>
+</article></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>أقسام مميزة</h2><p>عروض مختارة لكل قسم</p></div></div>
+    
+<div class="banners">
+  <a class="banner reveal" href="category.html?cat=fashion">
+    <img src="img/ban-fashion.webp" alt="">
+    <div class="in"><small>وصل حديثًا</small><h3>أزياء الخريف<br>خصم حتى ٤٠٪</h3><span class="btn">تسوّق القسم</span></div>
+  </a>
+  <a class="banner reveal d1" href="category.html?cat=electronics">
+    <img src="img/ban-elec.webp" alt="">
+    <div class="in"><small>الأجهزة</small><h3>لابتوبات<br>وإكسسوارات</h3><span class="btn">تسوّق</span></div>
+  </a>
+  <a class="banner reveal d2" href="category.html?cat=home">
+    <img src="img/ban-home.webp" alt="">
+    <div class="in"><small>البيت</small><h3>كل حاجة<br>للبيت</h3><span class="btn">تسوّق</span></div>
+  </a>
+</div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brandline"><span class="mark">ر</span><span style="font-family:Cairo;font-weight:800;font-size:19px">رفوف</span></div>
+        <p class="note">متجر إلكتروني متكامل: ٥٠ منتجًا موزعة على ١١ قسمًا، بأسعار بالجنيه المصري وشحن لكل المحافظات.</p>
+        <p class="note" style="color:#A79E8F">هذا الموقع نموذج تجريبي لأغراض العرض — لا توجد مدفوعات حقيقية ولا شحن فعلي.</p>
+      </div>
+      <div>
+        <h4>الأقسام</h4>
+        <ul><li><a href="category.html?cat=fashion">أزياء</a></li><li><a href="category.html?cat=electronics">إلكترونيات</a></li><li><a href="category.html?cat=beauty">جمال وعطور</a></li><li><a href="category.html?cat=home">منزل ومطبخ</a></li><li><a href="category.html?cat=sport">رياضة</a></li><li><a href="category.html?cat=kids">أطفال</a></li></ul>
+      </div>
+      <div>
+        <h4>خدمة العملاء</h4>
+        <ul>
+          <li><a href="#">سياسة الاسترجاع</a></li>
+          <li><a href="#">الشحن والتوصيل</a></li>
+          <li><a href="#">طرق الدفع</a></li>
+          <li><a href="#">الأسئلة الشائعة</a></li>
+          <li><a href="#">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li>الإسكندرية، مصر</li>
+          <li dir="ltr" style="text-align:right">19999</li>
+          <li>hello@rofouf.example</li>
+        </ul>
+        <div class="pay"><span>فوري</span><span>فاليو</span><span>فيزا</span><span>ماستركارد</span><span>الدفع عند الاستلام</span></div>
+      </div>
+    </div>
+    <div class="base">
+      <span>© ٢٠٢٦ رفوف — نموذج تجريبي. الأسماء والأسعار والصور للعرض فقط.</span>
+      <span>صُمّم وعُرض بواسطة سيف منتصر</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-mask" data-close-cart></div>
+<aside class="drawer" aria-label="سلة التسوق" aria-hidden="true">
+  <header>
+    <h3>سلة التسوق</h3>
+    <button class="act" type="button" data-close-cart aria-label="إغلاق"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></svg></button>
+  </header>
+  <div class="items" data-cart-items></div>
+  <footer>
+    <div class="tot"><span>الإجمالي</span><span data-cart-total>0 ج.م</span></div>
+    <button class="btn btn-primary" data-checkout>إتمام الشراء</button>
+    <p class="demo">نموذج تجريبي — لا يوجد دفع فعلي</p>
+  </footer>
+</aside>
+<div class="toast" data-toast><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span data-toast-text></span></div>
+<script src="app.js" defer></script>
+</body>
+</html>
